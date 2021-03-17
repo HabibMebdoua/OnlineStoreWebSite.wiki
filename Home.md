@@ -30,3 +30,5 @@ NEXT
 * you can edit any part in this project
 
 * if you want to help me this is my paypal `techameur@gmail.com`
+
+* you should to create a super user by the command `python manage.py createsuperuser` and go to the admin panel by adding `/admin` after the URL
